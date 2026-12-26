@@ -1,6 +1,6 @@
 # Gear Cube Extreme: God's number is 18
 
-Turning one face by any amount counts as one move (F, F2 ... F11, U, U2, U'). The [speedsolving wiki](https://www.speedsolving.com/wiki/index.php/God%27s_Algorithm) lists 17 to 25 for this metric (read on 26 December 2026), from [this post](http://forum.cubeman.org/?q=node/view/561).
+Turning one face by any amount counts as one move (F, F2 ... F11, U, U2, U'). The [speedsolving wiki](https://www.speedsolving.com/wiki/index.php/God%27s_Algorithm) lists 17 to 25 for this metric (as of 26 December 2026), from [this post](http://forum.cubeman.org/?q=node/view/561).
 
 **Status.** This is a computer proof. Nobody outside has reviewed it. The programs, the Lean files and this text were written with an AI system.
 
