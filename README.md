@@ -1,6 +1,13 @@
 # Gear Cube Extreme: God's number is 18
 
-Turning one face by any amount counts as one move (F, F2 ... F11, U, U2, U'). The [speedsolving wiki](https://www.speedsolving.com/wiki/index.php/God%27s_Algorithm) lists 17 to 25 for this metric (read on 26 December 2026), and gives [this post](http://forum.cubeman.org/?q=node/view/561) as its source. See [Credits](#credits).
+Turning one face by any amount counts as one move (F, F2 ... F11, U, U2, U').
+
+| Metric | Bound | Previously listed | Here | Proof | In Lean 4 |
+|---|---|---|---|---|---|
+| Face turns | upper | 25 | **18** | [PROOF.md](PROOF.md) | yes, no search result assumed; Lean's compiler is trusted too ([lean](lean/README.md)) |
+| Face turns | lower | 17 | **18** | [PROOF.md](PROOF.md) | yes, in the same way |
+
+The listed bounds are from the [speedsolving wiki](https://www.speedsolving.com/wiki/index.php/God%27s_Algorithm) (read on 26 December 2026), which gives [this post](http://forum.cubeman.org/?q=node/view/561) as its source. See [Credits](#credits). There is only one metric here, so the files are not split into folders by metric.
 
 **Status.** This is a computer proof. Nobody outside has reviewed it. The programs, the Lean files and this text were written with an AI system.
 
